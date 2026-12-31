@@ -1,12 +1,12 @@
 {
   "meta": {
     "site": "지원레이더",
-    "title": "지원금·국비지원 마감 스냅샷 (2026-12-31 저녁 KST)",
-    "updatedAt": "2026-12-31T20:30:00+09:00",
-    "dateLabel": "2026년 12월 31일 목요일",
+    "title": "지원금·국비지원 마감 스냅샷 (2027-01-01 새벽 KST)",
+    "updatedAt": "2027-01-01T02:31:58+09:00",
+    "dateLabel": "2027년 1월 1일 금요일",
     "dataType": "snapshot",
-    "dataNotice": "이 데이터는 2026년 12월 31일 저녁(KST) 기준 각 기관의 공식 공고·보도자료를 확인해 정리한 참고용 스냅샷입니다. 마감일·지원 금액·자격 요건은 기관 사정에 따라 변경되거나 조기 마감될 수 있으므로, 신청 전 반드시 공식 공고 원문에서 최종 확인하세요.",
-    "totalGrants": 35,
+    "dataNotice": "이 데이터는 2027-01-01 새벽(KST) 기준 각 기관의 공식 공고·보도자료를 확인해 정리한 참고용 스냅샷입니다. 공고 전 항목은 '공고 예정'으로 표시했습니다. 마감일·지원 금액·자격 요건은 기관 사정에 따라 변경되거나 조기 마감될 수 있으므로, 신청 전 반드시 공식 공고 원문에서 최종 확인하세요.",
+    "totalGrants": 41,
     "sources": [
       {
         "name": "기업마당 (중소벤처기업부)",
@@ -130,57 +130,335 @@
   ],
   "grants": [
     {
-      "id": "sbiz-voucher-2026",
-      "name": "소상공인 경영안정 바우처 (2026년 · 접수 연장)",
-      "org": "중소벤처기업부 · 소상공인시장진흥공단",
+      "region": "nation",
+      "regionDetail": "전국",
+      "benefitAmount": null,
+      "benefitNote": null,
+      "deadline": "2027-01-21T23:59:00+09:00",
+      "startDate": "2027-01-06",
+      "upcoming": false,
+      "deadlineNote": "기업 신청 1월 6~21일 · 청년 매칭 3~4월 (마감 시각은 공고문 확인)",
+      "statusOverride": null,
+      "tags": [
+        "todayPick"
+      ],
+      "addedAt": "2027-01-01",
+      "id": "youth-ai-first-job-2027",
+      "name": "2027년 청년 AI 첫 일자리 경력지원사업",
+      "org": "고용노동부·한국산업인력공단",
+      "target": [
+        "youth",
+        "jobseeker",
+        "smallbiz"
+      ],
+      "field": "voucher",
+      "emoji": "🤖",
+      "kind": "grant",
+      "benefit": "채용기업에 1인당 월 최대 235만 원 (인건비 225만 + 멘토링비 10만)",
+      "eligibilityShort": "정부 AI 교육·훈련 수료 미취업 청년을 채용하는 기업",
+      "summary": "AI 교육을 수료한 미취업 청년을 채용해 AI 전환(AX) 프로젝트를 맡기는 기업에 인건비와 멘토링비를 지원하는 2027년 신설 시범사업입니다. 기업 신청은 1월 6~21일, 청년은 3~4월 매칭 기간에 희망 기업에 지원해 5월부터 근무합니다.",
+      "support": "채용 청년 1인당 인건비 월 최대 225만 원과 멘토링비 월 10만 원을 기업에 지원합니다. 근로계약 기간은 1년, 1+1년, 2년 중 기업이 선택합니다.",
+      "targetDesc": "AI 개발·공급 5인 이상 기업, 또는 AI 전환을 진행 중이거나 예정인 10인 이상 1000인 미만 기업. 청년에게는 정부 AI 교육·훈련 수료자 대상입니다.",
+      "requirements": [
+        "기업: AX 프로젝트·직무 계획, 채용조건, 멘토링 계획 제출",
+        "청년: 정부 AI 교육·훈련 수료 미취업자 (3~4월 매칭)",
+        "단순 노무나 AI 보조도구 수준의 일반 업무는 주된 업무로 부여 불가"
+      ],
+      "documents": [
+        "참여기업 신청서 (전용 누리집 HRD4U 제출)",
+        "세부 서류는 공고문 확인"
+      ],
+      "procedure": [
+        "1월 6~21일 기업 신청 (HRD4U)",
+        "전문가 평가·현장실사 후 선정 발표",
+        "3~4월 청년-기업 매칭·채용",
+        "5월 근무 시작"
+      ],
+      "cautions": [
+        "기업은 4대 보험료 등을 부담하고 신입 초봉 수준 임금을 지급해야 합니다.",
+        "청년 신청은 지금이 아니라 3~4월 매칭 기간입니다."
+      ],
+      "applyMethod": "기업 온라인 신청 (HRD4U 전용 누리집)",
+      "applySite": "HRD4U",
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978931",
+      "score": 88
+    },
+    {
+      "region": "nation",
+      "regionDetail": "전국",
+      "benefitAmount": null,
+      "benefitNote": null,
+      "deadline": "2027-01-22T23:59:00+09:00",
+      "startDate": "2027-01-18",
+      "upcoming": false,
+      "deadlineNote": "참여대학 모집 1월 18~22일 · 학생 신청은 대학 선정 후",
+      "statusOverride": null,
+      "tags": [
+        "todayPick"
+      ],
+      "addedAt": "2027-01-01",
+      "id": "university-first-career-2027",
+      "name": "2027년 대학생 첫 경력 지원 사업",
+      "org": "교육부·한국산업기술진흥원",
+      "target": [
+        "youth"
+      ],
+      "field": "kdt",
+      "emoji": "🎓",
+      "kind": "education",
+      "benefit": "실습지원비 월 230만 원 내외 + 학생 참여비 월 10만 원",
+      "eligibilityShort": "대학·전문대학 재학 중 만 15~34세 미취업 청년 (총 6만 명)",
+      "summary": "대학생 4만 명과 전문대학생 2만 명이 전공·희망 직무에 맞는 현장실습으로 첫 경력을 쌓는 사업입니다. 지금은 참여대학 모집(1월 18~22일) 단계이고, 2월 대학 선정 후 3월부터 실습을 지원합니다.",
+      "support": "실습 기간 1~12개월 동안 월 230만 원 내외의 실습지원비와 월 10만 원의 학생 참여비를 지원하고, 이수 시 첫 경력 인증서를 발급합니다. 학점도 인정받을 수 있습니다.",
+      "targetDesc": "대학·전문대학 재학 중인 만 15세 이상 34세 이하 미취업 청년 총 6만 명.",
+      "requirements": [
+        "소속 대학이 참여대학으로 선정돼야 함 (2027년 2월 선정)",
+        "학생 신청 일정은 소속 대학 현장실습지원센터 안내 확인"
+      ],
+      "documents": [
+        "대학별 안내에 따름"
+      ],
+      "procedure": [
+        "1월 18~22일 참여대학 모집",
+        "2월 참여대학 선정",
+        "학생은 소속 대학을 통해 실습 기관·일정 안내",
+        "3월부터 현장실습 지원"
+      ],
+      "cautions": [
+        "학생이 지금 바로 신청하는 사업이 아닙니다. 소속 대학 선정 여부를 먼저 확인하세요."
+      ],
+      "applyMethod": "소속 대학 현장실습지원센터를 통해 안내",
+      "applySite": "교육부·한국산업기술진흥원",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978416#policyNews",
+      "score": 85
+    },
+    {
+      "region": "nation",
+      "regionDetail": "전국",
+      "benefitAmount": null,
+      "benefitNote": null,
+      "deadline": null,
+      "startDate": null,
+      "upcoming": true,
+      "deadlineNote": "공고 예정 · 세부 신청 일정은 공식 공고 확인",
+      "statusOverride": null,
+      "tags": [],
+      "addedAt": "2027-01-01",
+      "id": "youth-first-job-seeker-allowance-2027",
+      "name": "청년 첫 취업 구직촉진수당 (청년첫취업지원제도)",
+      "org": "고용노동부",
+      "target": [
+        "youth",
+        "jobseeker"
+      ],
+      "field": "voucher",
+      "emoji": "🧑‍💻",
+      "kind": "voucher",
+      "benefit": "구직촉진수당 월 65만 원 (기존 60만 원에서 인상)",
+      "eligibilityShort": "첫 취업을 준비하는 청년 구직자 (세부 요건 공고 예정)",
+      "summary": "국민취업지원제도를 청년첫취업지원제도로 분리·개편하면서 구직촉진수당을 월 60만 원에서 65만 원으로 올립니다. 신청 개시 일정과 세부 요건은 아직 공식 공고 전이라 공고 예정으로 표시합니다.",
+      "support": "구직촉진수당 월 65만 원. 지원 기간·참여 요건 등 세부 내용은 공식 공고에서 확정됩니다.",
+      "targetDesc": "첫 취업을 준비하는 청년 구직자. 소득·재산 등 세부 요건은 공고에서 확인해야 합니다.",
+      "requirements": [
+        "세부 자격 요건은 공식 공고 확인"
+      ],
+      "documents": [
+        "공고문 확인"
+      ],
+      "procedure": [
+        "공식 공고 게시 후 신청 안내 예정"
+      ],
+      "cautions": [
+        "아직 신청을 받는 단계가 아닙니다. 정보글의 일정만 보고 신청했다고 착각하지 마세요."
+      ],
+      "applyMethod": "공고 후 안내 예정",
+      "applySite": "고용24 (예정)",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978923",
+      "score": 82
+    },
+    {
+      "region": "nation",
+      "regionDetail": "전국",
+      "benefitAmount": 1000000,
+      "benefitNote": null,
+      "deadline": null,
+      "startDate": null,
+      "upcoming": true,
+      "deadlineNote": "공고 예정 · 2027년 하반기부터 지급",
+      "statusOverride": null,
+      "tags": [
+        "todayPick"
+      ],
+      "addedAt": "2027-01-01",
+      "id": "marriage-support-2027",
+      "name": "혼인지원금 (2027년 신설)",
+      "org": "정부 (재정경제부 발표)",
+      "target": [
+        "allpeople",
+        "youth"
+      ],
+      "field": "voucher",
+      "emoji": "💍",
+      "kind": "voucher",
+      "benefit": "부부당 생애 1회 100만 원",
+      "eligibilityShort": "2027년 1월 1일 이후 혼인신고한 부부 (소득·연령 제한 없음)",
+      "summary": "2027년 1월 1일 이후 혼인신고한 부부에게 소득·연령 제한 없이 100만 원을 지급합니다. 지급은 2027년 하반기부터이며 신청 방법·기간은 아직 공식 공고 전입니다.",
+      "support": "부부당 생애 1회 100만 원.",
+      "targetDesc": "2027년 1월 1일 이후 혼인신고한 부부. 소득·연령 제한은 없습니다 (2026-12-31 정부 발표 기준).",
+      "requirements": [
+        "2027-01-01 이후 혼인신고",
+        "신청 방법·기간은 공식 공고 확인"
+      ],
+      "documents": [
+        "공고문 확인"
+      ],
+      "procedure": [
+        "공식 공고 게시 후 신청 안내 예정",
+        "2027년 하반기부터 지급"
+      ],
+      "cautions": [
+        "초기 예산안의 연령 제한과 달라졌으니 최신 발표 기준(제한 없음)으로 보세요.",
+        "아직 신청을 받는 단계가 아닙니다."
+      ],
+      "applyMethod": "공고 후 안내 예정",
+      "applySite": "미정 (공고 예정)",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979056",
+      "score": 84
+    },
+    {
+      "region": "nation",
+      "regionDetail": "전국",
+      "benefitAmount": null,
+      "benefitNote": "우대지역은 아이맞이 +500만 원, 아동기본수당 월 30만 원",
+      "deadline": null,
+      "startDate": null,
+      "upcoming": true,
+      "deadlineNote": "공고 예정 · 2027년 7월 시행, 1월 출생아부터 소급",
+      "statusOverride": null,
+      "tags": [],
+      "addedAt": "2027-01-01",
+      "id": "child-welcome-allowance-2027",
+      "name": "아이맞이지원금 + 아동기본수당 (2027년 7월 시행)",
+      "org": "보건복지부",
+      "target": [
+        "allpeople"
+      ],
+      "field": "voucher",
+      "emoji": "👶",
+      "kind": "voucher",
+      "benefit": "아이맞이 첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원 + 아동기본수당 월 20만 원",
+      "eligibilityShort": "2027년 출생아 가정 및 13세 미만 아동 가정",
+      "summary": "기존 아동수당·부모급여·첫만남이용권을 통합 개편한 육아 지원입니다. 2027년 7월부터 시행하되 1월 출생아부터 소급 적용하고, 1~6월 출생아는 기존 급여를 먼저 받은 뒤 7월에 차액을 일괄 지급합니다.",
+      "support": "아이맞이지원금 첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원(우대지역 +500만 원, 분기별 4회 분할). 아동기본수당은 13세 미만 월 20만 원(우대지역 30만 원), 0~1세 가정보육 시 월 30만 원 추가.",
+      "targetDesc": "2027년 출생아 가정과 13세 미만 아동이 있는 가정. 세부 소득·거주 요건은 공고에서 확인해야 합니다.",
+      "requirements": [
+        "세부 자격·신청 방법은 공식 공고 확인"
+      ],
+      "documents": [
+        "공고문 확인"
+      ],
+      "procedure": [
+        "공식 공고 게시 후 신청 안내 예정",
+        "2027년 7월 시행·소급 지급"
+      ],
+      "cautions": [
+        "기존 급여와 중복·대체 관계는 공고문에서 꼭 확인하세요.",
+        "아직 신청을 받는 단계가 아닙니다."
+      ],
+      "applyMethod": "공고 후 안내 예정",
+      "applySite": "복지로 (예정)",
+      "url": "https://m.korea.kr/news/policyFocusView.do?newsId=148977274&pkgId=49500845",
+      "score": 83
+    },
+    {
+      "region": "nation",
+      "regionDetail": "전국",
+      "benefitAmount": null,
+      "benefitNote": null,
+      "deadline": null,
+      "startDate": null,
+      "upcoming": true,
+      "deadlineNote": "공고 예정 · 통합공고 포함, 개별공고 후 접수",
+      "statusOverride": null,
+      "tags": [],
+      "addedAt": "2027-01-01",
+      "id": "sbiz-health-care-2027",
+      "name": "2027년 소상공인 건강돌봄 지원 (신규)",
+      "org": "중소벤처기업부",
       "target": [
         "smallbiz"
       ],
       "field": "voucher",
-      "region": "nation",
-      "regionDetail": "전국",
-      "emoji": "💳",
+      "emoji": "🩺",
       "kind": "voucher",
-      "benefit": "1개사당 25만 원 바우처",
-      "benefitAmount": 250000,
-      "benefitNote": "공과금·4대보험료·차량연료비·전통시장 화재공제료에 사용",
-      "deadline": "2026-12-31T18:00:00+09:00",
-      "startDate": "2026-12-15",
-      "upcoming": false,
-      "deadlineNote": null,
-      "statusOverride": null,
-      "eligibilityShort": "'25년 연 매출 0원 초과 ~ 1억 400만 원 미만, 영업 중인 소상공인",
-      "summary": "공과금·4대보험료·차량연료비·전통시장 화재공제료에 쓸 수 있는 25만 원 바우처. 접수는 2026년 12월 31일 18시에 최종 마감했고, 사용기한은 2027년 2월 26일까지입니다.",
-      "support": "소상공인 1개사당 25만 원 한도의 바우처를 지원합니다. 전기·가스·수도요금, 4대 보험료, 차량 연료비, 전통시장 화재공제료에 사용할 수 있습니다. 당초 12월 18일 마감이었으나 중소벤처기업부 공고 제2026-673호(2026-12-15)로 접수 마감이 12월 31일 18시, 사용기한이 2027년 2월 26일로 연장됐습니다. 기한 내 쓰지 않은 잔액은 국고로 회수되고, 2027년에는 예산이 반영되지 않아 사업이 중단됩니다.",
-      "targetDesc": "'25년 연 매출액 0원 초과 1억 400만 원 미만이며 영업 중인 소상공인.",
+      "benefit": "건강돌봄비 10만 원 이내",
+      "eligibilityShort": "국가건강검진을 받은 소상공인",
+      "summary": "2027년 소상공인 지원사업 25개 중 신규 사업으로, 국가건강검진을 받은 소상공인에게 건강돌봄비를 지원합니다. 12월 29일 통합공고에 포함됐고 실제 접수는 사업별 개별공고 후 시작됩니다.",
+      "support": "건강돌봄비 10만 원 이내 (예산 1,330억 원).",
+      "targetDesc": "국가건강검진을 받은 소상공인. 세부 요건은 개별공고에서 확인해야 합니다.",
       "requirements": [
-        "'25년 연 매출액 0원 초과 ~ 1억 400만 원 미만",
-        "영업 중인 소상공인(사업자등록)",
-        "예산 소진 시 조기 마감될 수 있음",
-        "사용처: 공과금(전기·가스·수도), 4대보험료, 차량연료비, 전통시장 화재공제료"
+        "국가건강검진 수검",
+        "세부 요건은 개별공고 확인"
       ],
       "documents": [
-        "사업자등록번호·대표자 본인인증으로 온라인 신청 (별도 증빙서류 없이 간편 신청)",
-        "공고문·붙임 서식(기업마당 공고 PBLN_000000000128398)"
+        "개별공고문 확인"
       ],
       "procedure": [
-        "소상공인24 또는 소상공인경영안정바우처.kr 접속",
-        "사업자등록번호 입력·본인인증으로 자격 확인",
-        "온라인 신청서 제출",
-        "접수 결과 확인 후 사용처에서 바우처 결제(2027-02-26까지)"
+        "개별공고 게시 후 신청 안내 예정"
       ],
       "cautions": [
-        "접수는 2026-12-31(목) 18:00에 마감됨",
-        "사용기한 2027-02-26(금)이 지나면 미사용 잔액은 국고 회수",
-        "2027년에는 같은 사업이 이어지지 않을 예정",
-        "예산 소진 시 조기 마감될 수 있음"
+        "통합공고에 있다고 바로 신청할 수 있는 게 아닙니다. 개별공고를 기다리세요."
       ],
-      "applyMethod": "온라인 신청 (소상공인24 / 소상공인경영안정바우처.kr)",
-      "applySite": "소상공인24",
-      "url": "https://voucher.sbiz24.kr/",
-      "score": 88,
+      "applyMethod": "개별공고 후 안내 예정",
+      "applySite": "소상공인24 (예정)",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073760",
+      "score": 76
+    },
+    {
+      "region": "nation",
+      "regionDetail": "전국",
+      "benefitAmount": 1500000,
+      "benefitNote": null,
+      "deadline": null,
+      "startDate": null,
+      "upcoming": true,
+      "deadlineNote": "공고 예정 · 2027년 6월 시행 예정",
+      "statusOverride": null,
       "tags": [],
-      "addedAt": "2026-12-15"
+      "addedAt": "2027-01-01",
+      "id": "non-employed-parental-allowance-2027",
+      "name": "고용보험 미적용자 육아수당 (2027년 6월 시행 예정)",
+      "org": "고용노동부",
+      "target": [
+        "smallbiz",
+        "allpeople"
+      ],
+      "field": "voucher",
+      "emoji": "🍼",
+      "kind": "voucher",
+      "benefit": "월 50만 원 × 3개월 = 총 150만 원",
+      "eligibilityShort": "0세 자녀를 둔 1인 자영업자·특수형태근로종사자·프리랜서 등",
+      "summary": "고용보험에 가입하지 못한 1인 자영업자·프리랜서 등에게 육아수당을 주는 신규 제도입니다. 2027년 6월 시행 예정이며 신청 방법은 아직 공식 공고 전입니다.",
+      "support": "월 50만 원씩 3개월, 총 150만 원.",
+      "targetDesc": "0세 자녀를 둔 1인 자영업자·특수형태근로종사자·프리랜서 등. 출산 전년도 소득 요건(240만 원 이상) 등 세부 기준은 공고에서 확인해야 합니다.",
+      "requirements": [
+        "0세 자녀 양육",
+        "세부 소득 요건은 공식 공고 확인"
+      ],
+      "documents": [
+        "공고문 확인"
+      ],
+      "procedure": [
+        "공식 공고 게시 후 신청 안내 예정",
+        "2027년 6월 시행 예정"
+      ],
+      "cautions": [
+        "아직 신청을 받는 단계가 아닙니다."
+      ],
+      "applyMethod": "공고 후 안내 예정",
+      "applySite": "고용24 (예정)",
+      "url": "https://www.korea.kr/news/policyFocusView.do?pkgId=49500845&newsId=148977630&pWise=main&pWiseMain=F2",
+      "score": 78
     },
     {
       "id": "sbiz-insurance-premium-2027",
