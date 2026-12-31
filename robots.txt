@@ -10,4 +10,4 @@ Allow: /
 User-agent: AdsBot-Google
 Allow: /
 
-Sitemap: https://grantradar.kr/sitemap.xml
+Sitemap: https://ondj2022-cell.github.io/grant-radar/sitemap.xml
