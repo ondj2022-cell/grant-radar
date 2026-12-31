@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>지원레이더 — 지원금·국비지원 마감일 레이더 (2026.12.31 업데이트)</title>
+  <meta name="description" content="소상공인 지원금·정부 바우처·국민내일배움카드·KDT 국비지원·창업 지원사업의 마감일을 D-day로 한눈에. 대상·분야·지역 필터, 지원금 큰순 정렬, 찜하기, 공식 신청처 링크까지 한곳에서 확인하세요.">
+  <meta name="keywords" content="지원금, 정부지원금, 소상공인 지원금, 국비지원, KDT, 국민내일배움카드, 지원사업 마감, 창업 지원, 청년 지원금, 바우처, 지원레이더">
+  <meta name="author" content="지원레이더">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#3346c4">
+  <link rel="canonical" href="https://grantradar.kr/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="지원레이더">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="지원레이더 — 지원금·국비지원 마감일 레이더">
+  <meta property="og:description" content="마감이 코앞인 지원금·국비지원부터 상시 접수 사업까지. D-day 자동 계산, 대상·분야·지역 필터, 공식 신청처 링크를 한곳에서.">
+  <meta property="og:url" content="https://grantradar.kr/">
+  <meta property="og:image" content="https://grantradar.kr/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="지원레이더 — 지원금·국비지원 마감일 레이더">
+  <meta name="twitter:description" content="소상공인·청년·구직자를 위한 지원금·국비지원 마감 레이더. 공식 공고 기준 스냅샷.">
+  <meta name="twitter:image" content="https://grantradar.kr/assets/og-image.png">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Pretendard (CDN, 실패 시 시스템 한글 폰트로 자동 대체) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <!-- 테마 깜빡임 방지: 렌더 전에 저장된 테마 적용 -->
+  <script>
+    (function () {
+      try {
+        var k = 'grantRadar.theme', s = localStorage.getItem(k);
+        var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', s || (dark ? 'dark' : 'light'));
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+    })();
+  </script>
+
+  <!-- 구조화 데이터: WebSite + Organization + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://grantradar.kr/#website",
+        "name": "지원레이더",
+        "alternateName": "Grant Radar",
+        "url": "https://grantradar.kr/",
+        "inLanguage": "ko-KR",
+        "description": "소상공인 지원금·정부 바우처·국비지원(KDT·국민내일배움카드)·창업 지원사업의 마감일을 D-day로 정리한 한국형 지원금 레이더.",
+        "publisher": { "@id": "https://grantradar.kr/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": { "@type": "EntryPoint", "urlTemplate": "https://grantradar.kr/?q={search_term_string}" },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://grantradar.kr/#organization",
+        "name": "지원레이더",
+        "url": "https://grantradar.kr/",
+        "logo": "https://grantradar.kr/assets/icon-512.png",
+        "description": "정부·지자체·공공기관의 공식 공고를 확인해 지원금·국비지원 마감 정보를 정리하는 한국형 지원금 큐레이션 사이트."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://grantradar.kr/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "지원레이더의 마감일과 지원금은 실시간인가요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 31일 저녁(KST) 기준 각 기관의 공식 공고와 보도자료를 확인해 정리한 참고용 스냅샷입니다. 예산 소진 시 조기 마감되는 사업이 많으므로 신청 전 반드시 공식 공고 원문에서 마감일·금액·자격을 확인하세요." }
+          },
+          {
+            "@type": "Question",
+            "name": "D-day 배지는 어떻게 계산되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "공고에 적힌 마감 일시와 지금 시각을 비교해 자동으로 계산합니다. 당일이면 '오늘 마감', 지난 시각이면 '마감됨', 남은 날짜가 있으면 D-n으로 표시합니다. 마감일이 없는 사업은 '상시', 아직 모집 전인 사업은 '공고 예정'으로 표시합니다." }
+          },
+          {
+            "@type": "Question",
+            "name": "마감된 공고는 어떻게 숨기나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "공고 목록 위의 '마감된 공고 숨기기' 스위치를 켜면 마감된 공고가 목록에서 빠집니다. 이 설정은 현재 화면에만 적용됩니다." }
+          },
+          {
+            "@type": "Question",
+            "name": "찜한 공고는 어디에 저장되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "브라우저의 로컬 저장소(localStorage)에만 저장됩니다. 서버로 전송되지 않으며, 브라우저나 기기를 바꾸거나 저장 데이터를 지우면 초기화됩니다." }
+          },
+          {
+            "@type": "Question",
+            "name": "공식 신청 링크를 누르면 어디로 이동하나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "각 공고의 공식 기관 페이지(기업마당, 소상공인24, K-Startup, 고용24, 복지로, 지자체 누리집 등)로 새 창에서 이동합니다. 지원레이더는 신청을 대행하지 않으며, 접수는 해당 기관에서 직접 진행합니다." }
+          },
+          {
+            "@type": "Question",
+            "name": "융자(대출) 사업도 지원금과 같이 표시되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "네. 다만 정책자금·경영안정자금 같은 융자 사업은 카드와 상세 화면에 '융자' 또는 '융자·대출' 배지가 붙습니다. 보조금과 달리 갚아야 하는 돈이므로 금리·기간·상환 조건을 공고문에서 확인하세요." }
+          },
+          {
+            "@type": "Question",
+            "name": "수익·광고 관련 고지는 무엇인가요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "지원레이더는 Google AdSense 광고를 게재할 수 있고, 쿠팡 파트너스 등 제휴 프로그램에 참여할 수 있습니다. 제휴 링크가 활성화되면 해당 영역에 '광고' 배지와 대가성 문구를 표시합니다. 자세한 내용은 개인정보처리방침과 이용약관을 확인하세요." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#deals">본문(공고 목록)으로 바로가기</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="지원레이더 홈">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="grlg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#6c7dff"/><stop offset="1" stop-color="#23328f"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="url(#grlg)"/>
+          <circle cx="32" cy="32" r="21" fill="none" stroke="#fff" stroke-opacity=".34" stroke-width="2.4" stroke-dasharray="3 4"/>
+          <circle cx="32" cy="32" r="13" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2.4"/>
+          <path d="M32 32 L32 11 A21 21 0 0 1 50.2 21.5 Z" fill="#fff" fill-opacity=".92"/>
+          <circle cx="32" cy="32" r="3.8" fill="#fff"/>
+          <circle cx="43" cy="43" r="3.4" fill="#ffcf8a"/>
+        </svg>
+        <span class="brand-name">지원레이더</span>
+        <span class="brand-en">GRANT RADAR</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
+        <a href="#deals">공고 찾기</a>
+        <a href="#guide">지원금 가이드</a>
+        <a href="about.html">소개</a>
+        <a href="contact.html">제보·문의</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="다크 모드로 전환" aria-pressed="false" title="테마 전환">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5 8.6 8.6 0 1 0 20.5 14.2Z"/></svg>
+        </button>
+        <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mainNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> <span id="heroEyebrowText">2026년 12월 31일 목요일 · 20:30 기준 업데이트</span></p>
+          <h1 id="heroTitle">마감이 코앞인 지원금,<br><span class="hl">놓치지 않게 레이더로</span></h1>
+          <p class="hero-desc">소상공인 지원금 · 정부 바우처 · 국민내일배움카드 · KDT 국비지원 · 창업 지원사업을 한곳에. D-day 자동 계산과 공식 신청처 링크로 “오늘 마감”인 것부터 챙기세요.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#deals">전체 공고 보기</a>
+            <a class="btn btn-ghost" href="#guide">놓치지 않는 체크리스트</a>
+          </div>
+        </div>
+        <div class="hero-dial" aria-hidden="true">
+          <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+          <span class="sweep"></span>
+          <span class="core"><b id="heroDialCount">D-3</b><span>NEXT CLOSE</span></span>
+          <span class="chip c1">🔥 오늘 마감</span>
+          <span class="chip c2">🎓 KDT</span>
+          <span class="chip c3">🏪 소상공인</span>
+          <span class="chip c4">🏠 청년 주거</span>
+        </div>
+      </div>
+      <div class="container">
+        <div class="stats" id="heroStats" aria-label="지원금 공고 통계">
+          <!-- JS로 채워짐: 7일 내 마감 / 최대 지원금 / 국비·무료 교육 / 전체 공고 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 마감 임박 D-7 하이라이트 ================= -->
+    <section class="container picks-section" aria-labelledby="picksTitle">
+      <div class="section-head">
+        <h2 id="picksTitle">🎯 마감 임박 D-7 하이라이트</h2>
+        <p>7일 안에 접수가 끝나는 공고 가운데 지금 가장 먼저 챙겨야 할 3건입니다. 카드를 누르면 자격요건·서류·신청 절차가 열립니다.</p>
+      </div>
+      <div class="picks" id="topPicks">
+        <!-- JS로 채워짐 -->
+      </div>
+    </section>
+
+    <!-- ================= 광고: 상단 배너 ================= -->
+    <div class="container">
+      <div class="ad-slot" id="adTop" data-ad-slot="TOP_BANNER" aria-label="광고">광고 영역</div>
+    </div>
+
+    <!-- ================= 공고 전체 ================= -->
+    <section class="container deals-section" id="deals" aria-labelledby="dealsTitle">
+      <div class="section-head">
+        <h2 id="dealsTitle">지원금·국비지원 공고 전체</h2>
+        <p>대상·분야·지역 필터와 실시간 검색, 마감 임박순·지원금 큰순·최신 등록순 정렬로 내게 맞는 공고를 골라보세요. ♥ 버튼으로 찜한 공고만 따로 모아 볼 수 있습니다.</p>
+      </div>
+
+      <div class="toolbar" id="toolbar" role="search">
+        <div class="search-sort">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+            <input id="searchInput" type="search" placeholder="공고명·기관·키워드로 검색 (예: 바우처, KDT, 청년)" autocomplete="off" enterkeyhint="search" aria-label="지원사업 실시간 검색">
+            <button type="button" class="search-clear" id="searchClear" aria-label="검색어 지우기" hidden>×</button>
+          </div>
+          <select id="sortSelect" class="sort-select" aria-label="정렬 기준">
+            <option value="deadline">마감 임박순</option>
+            <option value="amount">지원금 큰순</option>
+            <option value="latest">최신 등록순</option>
+          </select>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label" aria-hidden="true">대상</span>
+          <div class="chip-row" id="targetChips" role="group" aria-label="대상 필터 및 찜한 공고"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label" aria-hidden="true">분야</span>
+          <div class="chip-row" id="fieldChips" role="group" aria-label="분야 필터"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label" aria-hidden="true">지역</span>
+          <div class="chip-row" id="regionChips" role="group" aria-label="지역 필터"></div>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <p class="results-count" id="resultsCount" aria-live="polite">공고를 불러오는 중…</p>
+        <div class="results-actions">
+          <label class="switch"><input type="checkbox" id="hideEnded"><span>마감된 공고 숨기기</span></label>
+          <button type="button" class="text-btn" id="resetFilters" hidden>필터 초기화</button>
+        </div>
+      </div>
+
+      <div class="deal-grid" id="dealGrid" aria-live="polite"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-emoji" aria-hidden="true">📡</div>
+        <h3 id="emptyTitle">조건에 맞는 공고가 없습니다</h3>
+        <p id="emptyDesc">검색어를 바꾸거나 필터를 초기화해 보세요.</p>
+        <p style="margin-top:14px"><button type="button" class="btn btn-outline" id="emptyReset">전체 공고 보기</button></p>
+      </div>
+    </section>
+
+    <!-- ================= 광고: 하단 ================= -->
+    <div class="container">
+      <div class="ad-slot" id="adBottom" data-ad-slot="BOTTOM" aria-label="광고">광고 영역</div>
+    </div>
+
+    <!-- ================= 가이드 / 오리지널 콘텐츠 ================= -->
+    <section class="guide-section" id="guide" aria-labelledby="guideTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="guideTitle">지원레이더 가이드 — 신청 전에 꼭 읽는 3가지</h2>
+          <p>공고 링크만 나열하지 않습니다. 지원금·국비지원을 놓치지 않기 위한 실전 체크리스트와 자격 확인 팁을 정리했습니다.</p>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card">
+            <span class="g-ico" aria-hidden="true">🧭</span>
+            <h3>지원금·국비지원 놓치지 않는 5단계 체크리스트</h3>
+            <p>지원사업은 “자격이 된다”는 확인보다 “제때, 서류 빠짐없이 냈는가”에서 갈립니다. 신청 전 아래 다섯 단계를 순서대로 확인하세요.</p>
+            <ol>
+              <li><strong>마감일이 ‘날짜’인지 ‘예산 소진’인지 보기</strong> — 예산 소진 시까지인 사업은 마감일이 없어도 먼저 닫힙니다. 카드의 D-day 배지가 ‘상시’여도 접수 시작일과 잔여 예산을 공고문에서 확인하세요.</li>
+              <li><strong>내 자격을 숫자로 대조하기</strong> — 업력(개업일 기준), 나이(출생연도), 매출(부가가치세 과세표준증명), 소득(건강보험료·소득금액증명), 사업장 소재지(주소)를 공고 기준일과 비교합니다.</li>
+              <li><strong>필요 서류부터 떼기</strong> — 사업자등록증명, 국세·지방세 완납증명서, 표준재무제표, 창업기업확인서 등은 발급에 며칠 이상 걸릴 수 있습니다. 마감 1주일 전에 서류 목록을 먼저 확정하세요.</li>
+              <li><strong>중복 지원·제외 요건 확인</strong> — 같은 사업의 유사 지원(월세 지원, 청년수당 등)이나 다른 정부지원사업과 겹치면 선정이 취소될 수 있습니다. 공고의 ‘지원 제외’ 항목을 꼭 읽으세요.</li>
+              <li><strong>제출 후 ‘접수 완료’ 상태까지 캡처</strong> — 온라인 접수는 마감 직전 접속 폭주로 끊기는 일이 있습니다. 신청 후 접수번호·제출완료 화면을 남기고, 선정 발표일 전까지 휴대전화 문자·이메일을 확인하세요.</li>
+            </ol>
+            <div class="example">예: 스마트공장 구축지원사업은 <b>2027-01-06 17:00</b> 마감이고 “17시 이후 신청·수정 불가”입니다. 12월 31일 기준으로는 D-6이지만, 서류를 준비하다 보면 금세 지나갑니다.</div>
+          </article>
+
+          <article class="guide-card">
+            <span class="g-ico" aria-hidden="true">🎓</span>
+            <h3>내일배움카드·KDT 국비지원 신청 방법 총정리</h3>
+            <p>국비지원 훈련은 “카드 발급 → 과정 선택 → 수강 신청” 순서로 이어집니다. 카드가 없으면 과정을 신청할 수 없으니 두 절차를 나눠서 준비하세요.</p>
+            <ul>
+              <li><strong>1단계 · 국민내일배움카드 발급</strong> — 고용24(work.go.kr) 또는 거주지 고용센터에서 신청합니다. 15~74세 국민 누구나 가능하지만 공무원·고소득 자영업자 등 일부는 제외됩니다. 자영업자는 개업 1년 이상·연매출 4억 원 미만이면 발급 가능합니다.</li>
+              <li><strong>2단계 · 과정 유형 고르기</strong> — KDT(K-디지털 트레이닝)는 6개월 내외의 집중 훈련으로 훈련수당과 취업 연계를 함께 줍니다. K-디지털 크레딧(디지털 기초역량훈련)은 AI·파이썬·데이터 같은 온라인 원격 기초 과정입니다.</li>
+              <li><strong>3단계 · 훈련기관 공고 확인</strong> — KDT는 기관별로 모집 기간·자부담·면접 일정이 다릅니다. 카드의 KDT 참여 이력이 있으면 일부 과정은 지원이 제한됩니다.</li>
+              <li><strong>4단계 · 구직 신청·상담</strong> — 실업자는 구직 신청이 필요하고, 140시간 이상 장기 과정은 훈련 진단·상담을 거쳐야 합니다.</li>
+              <li><strong>5단계 · 수강 신청·출석</strong> — 훈련수당은 출석률과 국민취업지원제도 유형에 따라 달라집니다. 자영업자는 훈련장려금이 원칙적으로 0원이니, 자부담·수당 조건을 먼저 계산하세요.</li>
+            </ul>
+            <div class="example">2027년에는 <b>AI 캠퍼스 2만 명</b>, <b>K-디지털 크레딧 10만 명</b>으로 확대되고, 비수도권 KDT 훈련수당은 월 최대 100만 원, AI·첨단산업 신기술 훈련 자부담은 최대 60만 원까지 면제됩니다.</div>
+          </article>
+
+          <article class="guide-card">
+            <span class="g-ico" aria-hidden="true">🏪</span>
+            <h3>소상공인·개인사업자 지원사업 자격 확인 팁</h3>
+            <p>소상공인 지원사업은 “매출·업력·업종·지역” 네 가지로 대부분 갈립니다. 신청 전에 내 사업의 숫자를 먼저 확인해 두면 공고를 읽는 속도가 달라집니다.</p>
+            <ul>
+              <li><strong>매출 기준</strong> — 공고마다 “'25년 연 매출 0원 초과 1억 400만 원 미만”처럼 기준 연도와 구간이 다릅니다. 부가가치세 과세표준증명원(면세사업자는 수입금액증명)으로 정확한 숫자를 확인하세요.</li>
+              <li><strong>업력 기준</strong> — 사업자등록증의 개업연월일이 기준입니다. ‘창업 3년 이내’는 공고일 기준으로 계산하므로, 3년이 임박했다면 지금이 마지막 기회일 수 있습니다.</li>
+              <li><strong>소상공인 여부</strong> — 상시근로자 5명 미만(광업·제조업·건설업·운수업은 10명 미만)과 업종별 매출 기준을 함께 봅니다. 업종이 다르면 매출 상한도 달라집니다.</li>
+              <li><strong>지역·사업장</strong> — 지자체 사업은 사업자등록증 주소가 해당 시·군·구에 있어야 합니다. 사업장 이전 계획이 있다면 이전 후 신청하는 편이 안전합니다.</li>
+              <li><strong>제외 업종·이력</strong> — 유흥·사행업, 부동산업, 프랜차이즈, 이미 같은 사업을 받은 연도 등은 제외되는 경우가 많습니다. 신청 전 ‘지원 제외’ 표를 확인하세요.</li>
+            </ul>
+            <div class="example">예: ‘소상공인 경영안정 바우처’는 '25년 연 매출 <b>0원 초과 ~ 1억 400만 원 미만</b>이 대상이고, ‘2027년 소상공인 정책자금’은 업력·신용점수(NCB)에 따라 자금 종류가 달라집니다.</div>
+          </article>
+
+          <article class="guide-card">
+            <span class="g-ico" aria-hidden="true">🔎</span>
+            <h3>‘공고 예정’ 사업은 어떻게 준비하나요?</h3>
+            <p>매년 12월~1월에는 통합 공고가 쏟아지고, 실제 모집 공고는 1월·3월·7월에 나뉘어 올라옵니다. 예고된 사업을 미리 알면 서류 준비에서 앞서갈 수 있습니다.</p>
+            <ul>
+              <li><strong>‘공고 예정’은 신청이 아직 열리지 않았다는 뜻</strong> — 카드에 ‘공고 예정’으로 표시된 사업은 모집 공고가 게시된 뒤에만 신청할 수 있습니다. 예상 시기와 금액은 공고문이 나오면 달라질 수 있습니다.</li>
+              <li><strong>미리 준비할 것</strong> — 사업자등록증명, 재무제표, 국세·지방세 완납증명, 사업계획서 초안. 신용점수 확인서는 미리 뽑아 개선할 시간을 두세요.</li>
+              <li><strong>알림 받는 방법</strong> — 기업마당·K-Startup·소상공인24의 공고 게시판을 즐겨찾기하고, 지원레이더의 ♥ 찜 버튼으로 관심 사업을 모아 두면 12월~1월 갱신 때 다시 확인하기 편합니다.</li>
+              <li><strong>통합 공고와 개별 공고 구분</strong> — 통합 공고는 “올해 이런 사업이 있으니 준비하라”는 지도이고, 실제 신청 자격·기간은 개별 공고에 적혀 있습니다.</li>
+              <li><strong>일정이 겹치지 않게</strong> — 같은 달에 여러 사업을 신청할 수 있지만, 중복 지원 제한이 있는 사업이 있으니 하나를 고를 기준(지원 규모·내 부담금)을 먼저 정하세요.</li>
+            </ul>
+            <div class="example">2027년 초기창업패키지는 <b>1월</b>, 모두의 창업 프로젝트는 <b>2~3월</b>, 청년창업사관학교는 <b>3월</b> 모집 공고가 예정되어 있습니다(2027년 창업지원사업 통합공고 기준).</div>
+          </article>
+        </div>
+
+        <!-- 데이터 안내 -->
+        <div class="data-notice" role="note">
+          <span class="dn-ico" aria-hidden="true">📌</span>
+          <div>
+            <b>데이터 안내</b> — <span id="dataNoticeText">이 데이터는 2026년 12월 31일 저녁(KST) 기준 각 기관의 공식 공고·보도자료를 확인해 정리한 참고용 스냅샷입니다. 마감일·지원 금액·자격 요건은 기관 사정에 따라 변경되거나 조기 마감될 수 있으므로, 신청 전 반드시 공식 공고 원문에서 최종 확인하세요.</span>
+            <br>지원레이더는 신청을 대행하지 않으며, 접수·선정은 각 기관이 진행합니다. 사이트에는 광고·제휴 링크가 포함될 수 있습니다.
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq" id="faq" aria-labelledby="faqTitle">
+          <h3 id="faqTitle">자주 묻는 질문 (FAQ)</h3>
+
+          <details>
+            <summary>지원레이더의 마감일과 지원금은 실시간인가요?</summary>
+            <div class="faq-a">2026년 12월 31일 저녁(KST) 기준 각 기관의 공식 공고와 보도자료를 확인해 정리한 참고용 스냅샷입니다. 예산 소진 시 조기 마감되는 사업이 많으므로 신청 전 반드시 공식 공고 원문에서 마감일·금액·자격을 확인하세요.</div>
+          </details>
+          <details>
+            <summary>D-day 배지는 어떻게 계산되나요?</summary>
+            <div class="faq-a">공고에 적힌 마감 일시와 지금 시각을 비교해 자동으로 계산합니다. 당일이면 '오늘 마감', 지난 시각이면 '마감됨', 남은 날짜가 있으면 D-n으로 표시합니다. 마감일이 없는 사업은 '상시', 아직 모집 전인 사업은 '공고 예정'으로 표시합니다.</div>
+          </details>
+          <details>
+            <summary>마감된 공고는 어떻게 숨기나요?</summary>
+            <div class="faq-a">공고 목록 위의 '마감된 공고 숨기기' 스위치를 켜면 마감된 공고가 목록에서 빠집니다. 이 설정은 현재 화면에만 적용됩니다.</div>
+          </details>
+          <details>
+            <summary>찜한 공고는 어디에 저장되나요?</summary>
+            <div class="faq-a">브라우저의 로컬 저장소(localStorage)에만 저장됩니다. 서버로 전송되지 않으며, 브라우저나 기기를 바꾸거나 저장 데이터를 지우면 초기화됩니다.</div>
+          </details>
+          <details>
+            <summary>공식 신청 링크를 누르면 어디로 이동하나요?</summary>
+            <div class="faq-a">각 공고의 공식 기관 페이지(기업마당, 소상공인24, K-Startup, 고용24, 복지로, 지자체 누리집 등)로 새 창에서 이동합니다. 지원레이더는 신청을 대행하지 않으며, 접수는 해당 기관에서 직접 진행합니다.</div>
+          </details>
+          <details>
+            <summary>융자(대출) 사업도 지원금과 같이 표시되나요?</summary>
+            <div class="faq-a">네. 다만 정책자금·경영안정자금 같은 융자 사업은 카드와 상세 화면에 '융자' 또는 '융자·대출' 배지가 붙습니다. 보조금과 달리 갚아야 하는 돈이므로 금리·기간·상환 조건을 공고문에서 확인하세요.</div>
+          </details>
+          <details>
+            <summary>수익·광고 관련 고지는 무엇인가요?</summary>
+            <div class="faq-a">지원레이더는 Google AdSense 광고를 게재할 수 있고, 쿠팡 파트너스 등 제휴 프로그램에 참여할 수 있습니다. 제휴 링크가 활성화되면 해당 영역에 '광고' 배지와 대가성 문구를 표시합니다. 자세한 내용은 <a href="privacy.html" style="color:var(--brand-strong);text-decoration:underline">개인정보처리방침</a>과 <a href="terms.html" style="color:var(--brand-strong);text-decoration:underline">이용약관</a>을 확인하세요.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="지원레이더 홈">
+            <span class="brand-name">지원레이더</span>
+            <span class="brand-en">GRANT RADAR</span>
+          </a>
+          <p class="footer-desc">마감이 코앞인 지원금·국비지원을 D-day로 골라주는 지원금 레이더. 소상공인 지원금, 정부 바우처, 국민내일배움카드·KDT, 창업·주거·금융 지원사업을 공식 공고 기준으로 정리합니다.</p>
+        </div>
+        <div class="footer-col">
+          <h4>서비스</h4>
+          <ul>
+            <li><a href="index.html#deals">공고 찾기</a></li>
+            <li><a href="index.html#guide">지원금 가이드</a></li>
+            <li><a href="index.html#faq">자주 묻는 질문</a></li>
+            <li><a href="about.html">서비스 소개</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>정책 · 안내</h4>
+          <ul>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="terms.html">이용약관</a></li>
+            <li><a href="contact.html">제보 · 문의</a></li>
+            <li><a href="contact.html#report">공고 제보하기</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>대가성 고지</h4>
+          <p class="disclosure"><b>제휴·광고 고지</b><br><span data-disclosure>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
+          <p class="footer-desc" style="margin-top:8px">문의: <a href="mailto:contact@grantradar.kr" data-contact-email style="text-decoration:underline;color:var(--brand-strong)">contact@grantradar.kr</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> 지원레이더 (Grant Radar). 본 사이트는 정부·기관이 아니며 신청을 대행하지 않습니다.</span>
+        <span id="footerUpdated">데이터 기준: 2026.12.31 20:30 스냅샷</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= 상세 모달 (드로어) ================= -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalBody"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="assets/common.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

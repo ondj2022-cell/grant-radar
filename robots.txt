@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /screenshots/
+
+# AdSense 크롤러 허용
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://grantradar.kr/sitemap.xml

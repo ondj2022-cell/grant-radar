@@ -1,0 +1,15 @@
+{
+  "name": "지원레이더 — 지원금·국비지원 마감 레이더",
+  "short_name": "지원레이더",
+  "description": "소상공인 지원금·정부 바우처·국민내일배움카드·KDT 국비지원·창업 지원사업의 마감일을 D-day로 정리한 지원금 레이더.",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f4fb",
+  "theme_color": "#3346c4",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
