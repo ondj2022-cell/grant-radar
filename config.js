@@ -27,9 +27,9 @@ window.GRANT_RADAR_CONFIG = {
   /* ── 쿠팡 파트너스 ────────────────────────────────────────────────── */
   // true + COUPANG_PARTNERS_TAG 를 채우면 쿠팡 파트너스 추천 박스가 켜지고
   // 확인된 제휴 링크(AFFILIATE_URL_MAP 또는 productKey 딥링크)에만 sponsored가 붙습니다.
-  COUPANG_PARTNERS_ENABLED: false,
+  COUPANG_PARTNERS_ENABLED: true,
   // 쿠팡 파트너스 → 내 정보 → 계정관리에서 확인하는 추적 코드(lptag). 예: "AF1234567"
-  COUPANG_PARTNERS_TAG: "",
+  COUPANG_PARTNERS_TAG: "AF9746612",
   COUPANG_DISCLOSURE_TEXT:
     "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   // 상품 ID(productKey)가 있을 때 자동으로 만들어지는 딥링크 형식 (쿠팡 파트너스 공식 형식)
