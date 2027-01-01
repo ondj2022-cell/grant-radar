@@ -25,7 +25,7 @@
     view: 'all', // 'all' | 'bookmarks'
     q: '',
     sort: 'deadline', // deadline | amount | latest
-    hideEnded: false,
+    hideEnded: true,
     bookmarks: new Set(),
     modalId: null,
     lastFocused: null
@@ -438,7 +438,7 @@
       countEl.innerHTML = '총 <b>' + list.length + '</b>개 공고' + (bits.length ? ' · ' + esc(bits.join(' · ')) : '');
     }
     var resetBtn = $('#resetFilters');
-    var dirty = state.target !== 'all' || state.field !== 'all' || state.region !== 'all' || state.q.trim() !== '' || state.view !== 'all' || state.sort !== 'deadline' || state.hideEnded;
+    var dirty = state.target !== 'all' || state.field !== 'all' || state.region !== 'all' || state.q.trim() !== '' || state.view !== 'all' || state.sort !== 'deadline' || !state.hideEnded;
     if (resetBtn) resetBtn.hidden = !dirty;
   }
 
@@ -808,11 +808,11 @@
 
   function resetAll() {
     state.target = 'all'; state.field = 'all'; state.region = 'all'; state.view = 'all';
-    state.q = ''; state.sort = 'deadline'; state.hideEnded = false;
+    state.q = ''; state.sort = 'deadline'; state.hideEnded = true;
     var input = $('#searchInput'); if (input) input.value = '';
     var clearBtn = $('#searchClear'); if (clearBtn) clearBtn.hidden = true;
     var sortSel = $('#sortSelect'); if (sortSel) sortSel.value = 'deadline';
-    var hideEnded = $('#hideEnded'); if (hideEnded) hideEnded.checked = false;
+    var hideEnded = $('#hideEnded'); if (hideEnded) hideEnded.checked = true;
     render();
   }
 
