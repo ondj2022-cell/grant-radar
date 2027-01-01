@@ -11,6 +11,8 @@
   var GR = window.GR || { toast: function () {}, copyText: function () { return Promise.resolve(); }, ensureAdsense: function () { return false; } };
 
   var BANNER_AD_EVERY = 8; // 카드 8개마다 인피드 광고 1개
+  var COUPANG_INFEED_EVERY = 12; // 쿠팡 파트너스 인피드: 카드 12개마다 1개
+  var COUPANG_INFEED_MAX = 3; // 한 화면 최대 3개
 
   /* ---------- 상태 ---------- */
   var state = {
@@ -115,7 +117,11 @@
   function isAffiliateItem(item) {
     var map = CFG.AFFILIATE_URL_MAP || {};
     if (map[item.id]) return true;
-    return !!(CFG.COUPANG_PARTNERS_ENABLED && CFG.COUPANG_PARTNERS_TAG && item.productKey);
+    if (!CFG.COUPANG_PARTNERS_ENABLED || !CFG.COUPANG_PARTNERS_TAG) return false;
+    if (item.productKey) return true;
+    // lptag 가 붙은 검색 링크도 파트너스 제휴 링크다.
+    var tpl = CFG.COUPANG_SEARCH_TEMPLATE || '';
+    return !!((item.query || item.title) && tpl.indexOf('lptag=') !== -1);
   }
   function resolveAffiliateUrl(item) {
     var map = CFG.AFFILIATE_URL_MAP || {};
@@ -125,8 +131,10 @@
         .replace('{tag}', encodeURIComponent(CFG.COUPANG_PARTNERS_TAG))
         .replace('{productKey}', encodeURIComponent(item.productKey));
     }
-    var tpl = CFG.COUPANG_SEARCH_TEMPLATE || 'https://www.coupang.com/np/search?q={query}';
-    return tpl.replace('{query}', encodeURIComponent(item.query || item.title || ''));
+    var tpl = CFG.COUPANG_SEARCH_TEMPLATE || 'https://www.coupang.com/np/search?q={query}&channel=user&lptag={tag}';
+    return tpl
+      .replace('{query}', encodeURIComponent(item.query || item.title || ''))
+      .replace('{tag}', encodeURIComponent(CFG.COUPANG_PARTNERS_TAG || ''));
   }
 
   /* ---------- AdSense 슬롯 (미설정 시 박스 자체를 렌더링하지 않음) ---------- */
@@ -419,6 +427,11 @@
       var html = '';
       list.forEach(function (g, i) {
         html += cardHTML(g);
+        var cpSlot = coupangInfeedSlot(i, list.length);
+        // 애드센스 인피드와 같은 자리(24번째 등)에서는 겹치지 않게 애드센스를 우선한다.
+        if (cpSlot >= 0 && !((i + 1) % BANNER_AD_EVERY === 0 && adConfigured('INFEED'))) {
+          html += affiliateInfeedHTML(cpSlot);
+        }
         if ((i + 1) % BANNER_AD_EVERY === 0 && i !== list.length - 1 && adConfigured('INFEED')) {
           html += '<div class="ad-slot is-infeed" data-ad-slot="INFEED" aria-label="광고"></div>';
         }
@@ -514,19 +527,37 @@
   }
 
   /* ---------- 쿠팡 파트너스 추천 박스 ---------- */
-  function affiliateBoxHTML() {
+  function affiliateItemHTML(it, compact) {
+    var aff = isAffiliateItem(it);
+    var url = resolveAffiliateUrl(it);
+    var rel = 'noopener noreferrer' + (aff ? ' sponsored' : '');
+    return '<a class="affiliate-item js-affiliate" href="' + esc(url) + '" target="_blank" rel="' + rel + '" data-affiliate="' + (aff ? '1' : '0') + '">' +
+      '<span class="ai-emoji" aria-hidden="true">' + esc(it.emoji || '🛒') + '</span>' +
+      '<span class="ai-main"><span class="ai-title">' + esc(it.title) + '</span>' +
+      (compact ? '' : '<br><span class="ai-desc">' + esc(it.desc || '') + '</span>') + '</span>' +
+      '<span class="ai-go">' + (compact ? '보기 ↗' : '쿠팡에서 보기 ↗') + '</span></a>';
+  }
+  // 공고 분야에 따라 모달 추천 순서를 바꾼다 (예: 창업이면 장부·USB 먼저).
+  var AFFILIATE_FIELD_ORDER = {
+    startup: ['bookkeeping', 'usb-drive', 'laptop-stand', 'book-cert'],
+    kdt: ['book-cert', 'laptop-stand', 'usb-drive', 'bookkeeping'],
+    finance: ['bookkeeping', 'usb-drive', 'book-cert', 'laptop-stand'],
+    housing: ['usb-drive', 'bookkeeping', 'laptop-stand', 'book-cert'],
+    voucher: ['book-cert', 'laptop-stand', 'bookkeeping', 'usb-drive']
+  };
+  function affiliateBoxHTML(g) {
     if (!CFG.COUPANG_PARTNERS_ENABLED) return '';
-    var items = CFG.AFFILIATE_ITEMS || [];
+    var items = (CFG.AFFILIATE_ITEMS || []).slice();
     if (!items.length) return '';
-    var rows = items.map(function (it) {
-      var aff = isAffiliateItem(it);
-      var url = resolveAffiliateUrl(it);
-      var rel = 'noopener noreferrer' + (aff ? ' sponsored' : '');
-      return '<a class="affiliate-item js-affiliate" href="' + esc(url) + '" target="_blank" rel="' + rel + '" data-affiliate="' + (aff ? '1' : '0') + '">' +
-        '<span class="ai-emoji" aria-hidden="true">' + esc(it.emoji || '🛒') + '</span>' +
-        '<span class="ai-main"><span class="ai-title">' + esc(it.title) + '</span><br><span class="ai-desc">' + esc(it.desc || '') + '</span></span>' +
-        '<span class="ai-go">쿠팡에서 보기 ↗</span></a>';
-    }).join('');
+    var order = (g && AFFILIATE_FIELD_ORDER[g.field]) || [];
+    if (order.length) {
+      items.sort(function (a, b) {
+        var ia = order.indexOf(a.id); if (ia === -1) ia = order.length;
+        var ib = order.indexOf(b.id); if (ib === -1) ib = order.length;
+        return ia - ib;
+      });
+    }
+    var rows = items.map(function (it) { return affiliateItemHTML(it, false); }).join('');
     return '' +
       '<div class="affiliate-box" id="affiliateBox" aria-label="광고 · 추천 상품">' +
         '<div class="affiliate-head"><span class="badge badge-ad">광고</span><h4>국비지원·창업 준비에 함께 쓰는 필수템</h4></div>' +
@@ -534,6 +565,34 @@
         '<div class="affiliate-list">' + rows + '</div>' +
         '<p class="affiliate-disclosure partners-disclosure" data-disclosure>' + esc(CFG.COUPANG_DISCLOSURE_TEXT || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.') + '</p>' +
       '</div>';
+  }
+
+  // 목록 인피드 광고 자리: 카드 12개마다 1개, 최대 3개, 마지막 카드 뒤에는 넣지 않는다.
+  function coupangInfeedSlot(idx, total) {
+    var n = idx + 1;
+    if (n % COUPANG_INFEED_EVERY !== 0 || idx >= total - 1) return -1;
+    var slot = n / COUPANG_INFEED_EVERY - 1;
+    return slot < COUPANG_INFEED_MAX ? slot : -1;
+  }
+  function rotateAffiliateItems(items, slot, count) {
+    if (!items.length) return [];
+    var n = Math.min(count, items.length);
+    var start = ((slot % items.length) + items.length) % items.length;
+    var out = [];
+    for (var k = 0; k < n; k++) out.push(items[(start + k) % items.length]);
+    return out;
+  }
+  function affiliateInfeedHTML(slot) {
+    if (!CFG.COUPANG_PARTNERS_ENABLED || !CFG.COUPANG_PARTNERS_TAG) return '';
+    var pool = CFG.COUPANG_INFEED_ITEMS || CFG.AFFILIATE_ITEMS || [];
+    var picked = rotateAffiliateItems(pool, slot, 3);
+    if (!picked.length) return '';
+    var rows = picked.map(function (it) { return affiliateItemHTML(it, true); }).join('');
+    return '<aside class="affiliate-box affiliate-infeed" aria-label="광고 · 쿠팡 파트너스 추천 상품">' +
+      '<div class="affiliate-head"><span class="badge badge-ad">광고</span><h4>준비물도 함께 챙겨 보세요</h4></div>' +
+      '<div class="affiliate-list">' + rows + '</div>' +
+      '<p class="affiliate-disclosure partners-disclosure">' + esc(CFG.COUPANG_DISCLOSURE_TEXT || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.') + '</p>' +
+      '</aside>';
   }
 
   /* ---------- 상세 모달 ---------- */
@@ -604,7 +663,7 @@
             '<a class="btn btn-sm btn-primary js-official" href="' + esc(g.url) + '" target="_blank" rel="noopener noreferrer" data-id="' + esc(g.id) + '">공식 공고 보기 ' + I.arrow + '</a>' +
           '</div>' +
         '</div>' +
-        affiliateBoxHTML() +
+        affiliateBoxHTML(g) +
         (adConfigured('DETAIL') ? '<div class="modal-section ad-slot" data-ad-slot="DETAIL" aria-label="광고"></div>' : '') +
         '<p class="modal-meta">기준 시각: ' + esc(fmtDateTime(state.data.meta.updatedAt)) + ' 스냅샷 · ' + esc(state.data.meta.dataNotice || '') + '</p>' +
       '</div>' +
