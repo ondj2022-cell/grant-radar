@@ -26,7 +26,7 @@ window.GRANT_RADAR_CONFIG = {
 
   /* ── 쿠팡 파트너스 ────────────────────────────────────────────────── */
   // true + COUPANG_PARTNERS_TAG 를 채우면 쿠팡 파트너스 추천 박스가 켜지고
-  // 확인된 제휴 링크(AFFILIATE_URL_MAP 또는 productKey 딥링크)에만 sponsored가 붙습니다.
+  // 제휴 링크(AFFILIATE_URL_MAP·productKey 딥링크·lptag 검색 링크)에 sponsored가 붙습니다.
   COUPANG_PARTNERS_ENABLED: true,
   // 쿠팡 파트너스 → 내 정보 → 계정관리에서 확인하는 추적 코드(lptag). 예: "AF1234567"
   COUPANG_PARTNERS_TAG: "AF9746612",
@@ -38,12 +38,13 @@ window.GRANT_RADAR_CONFIG = {
   // 추천 상품 id 별로 직접 발급받은 제휴 링크(단축 링크 등)를 1:1 매핑합니다. (가장 우선 적용)
   // 예: "book-cert": "https://link.coupang.com/a/abcdXYZ"
   AFFILIATE_URL_MAP: {},
-  // 상품이 없을 때 쓰는 쿠팡 일반 검색 URL (제휴 링크 아님 — sponsored 미적용)
-  COUPANG_SEARCH_TEMPLATE: "https://www.coupang.com/np/search?q={query}&channel=user",
+  // 상품이 없을 때 쓰는 쿠팡 검색 URL. lptag(파트너스 추적 코드)가 붙어 있어
+  // 제휴 링크로 동작하며 sponsored 가 적용됩니다. {tag} 는 아래 태그로 치환됩니다.
+  COUPANG_SEARCH_TEMPLATE: "https://www.coupang.com/np/search?q={query}&channel=user&lptag={tag}",
   // 국비지원·자격증·창업 준비 맥락에서 자연스러운 추천 카드 (선택형).
   // COUPANG_PARTNERS_ENABLED=true 일 때만 상세 모달에 '광고' 박스로 노출됩니다.
-  // productKey / AFFILIATE_URL_MAP 이 없으면 쿠팡 '검색 결과'로만 연결하며,
-  // 확인되지 않은 파트너스 추적 URL을 만들어 넣지 않습니다.
+  // productKey / AFFILIATE_URL_MAP 이 없으면 lptag 가 붙은 쿠팡 검색 결과로 연결합니다.
+  // 목록 인피드 광고(카드 12개마다 1개, 최대 3개)도 이 항목들을 회전해 보여줍니다.
   AFFILIATE_ITEMS: [
     {
       id: "book-cert",
