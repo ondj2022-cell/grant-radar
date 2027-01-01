@@ -33,7 +33,7 @@
   }
 
   function copyText(text) {
-    if (navigator.clipboard && window.isSecureContext) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
       return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
     }
     return Promise.resolve(legacyCopy(text));
