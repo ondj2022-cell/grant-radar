@@ -786,3 +786,10 @@ img{max-width:100%;height:auto}
   .today-strip{margin:14px 16px;padding:16px}
   .today-actions button{flex:1 1 140px}
 }
+
+/* 쿠팡 파트너스 목록 인피드 광고 카드 (카드 그리드 한 칸) */
+.affiliate-infeed{margin-top:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.affiliate-infeed .affiliate-head{margin-bottom:0}
+.affiliate-infeed .affiliate-item{min-height:48px}
+.affiliate-infeed .affiliate-disclosure{margin-top:auto}
+.affiliate-infeed .badge-ad{box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
