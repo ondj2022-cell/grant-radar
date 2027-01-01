@@ -129,26 +129,24 @@
     return tpl.replace('{query}', encodeURIComponent(item.query || item.title || ''));
   }
 
-  /* ---------- AdSense 슬롯 ---------- */
-  function adSlotHTML(key) {
+  /* ---------- AdSense 슬롯 (미설정 시 박스 자체를 렌더링하지 않음) ---------- */
+  function adConfigured(key) {
     var slots = CFG.ADSENSE_SLOTS || {};
-    var slotId = slots[key];
-    var client = CFG.ADSENSE_CLIENT_ID;
-    if (client && slotId) {
-      return '<ins class="adsbygoogle" style="display:block" data-ad-client="' + esc(client) + '" data-ad-slot="' + esc(slotId) +
-        '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
-    }
-    return '<div class="ad-ph"><b>광고 영역</b><span>' +
-      (client ? '이 슬롯의 ID(ADSENSE_SLOTS.' + key + ')를 config.js에 입력하면 광고가 표시됩니다.' :
-        'config.js에 ADSENSE_CLIENT_ID와 광고 슬롯 ID를 입력하면 이 자리에 실제 광고가 표시됩니다.') +
-      '</span></div>';
+    return !!(CFG.ADSENSE_CLIENT_ID && slots[key]);
+  }
+  function adSlotHTML(key) {
+    if (!adConfigured(key)) return '';
+    var slots = CFG.ADSENSE_SLOTS || {};
+    return '<ins class="adsbygoogle" style="display:block" data-ad-client="' + esc(CFG.ADSENSE_CLIENT_ID) + '" data-ad-slot="' + esc(slots[key]) +
+      '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
   }
 
   function fillAdSlot(el) {
     if (!el) return;
     var key = el.getAttribute('data-ad-slot');
-    var slots = CFG.ADSENSE_SLOTS || {};
-    var live = !!(CFG.ADSENSE_CLIENT_ID && slots[key]);
+    var live = adConfigured(key);
+    if (!live) { el.remove(); return; }
+    el.hidden = false;
     el.innerHTML = adSlotHTML(key);
     if (live) {
       GR.ensureAdsense();
@@ -421,7 +419,7 @@
       var html = '';
       list.forEach(function (g, i) {
         html += cardHTML(g);
-        if ((i + 1) % BANNER_AD_EVERY === 0 && i !== list.length - 1) {
+        if ((i + 1) % BANNER_AD_EVERY === 0 && i !== list.length - 1 && adConfigured('INFEED')) {
           html += '<div class="ad-slot is-infeed" data-ad-slot="INFEED" aria-label="광고"></div>';
         }
       });
@@ -532,9 +530,9 @@
     return '' +
       '<div class="affiliate-box" id="affiliateBox" aria-label="광고 · 추천 상품">' +
         '<div class="affiliate-head"><span class="badge badge-ad">광고</span><h4>국비지원·창업 준비에 함께 쓰는 필수템</h4></div>' +
-        '<p class="affiliate-note">아래 링크는 쿠팡 파트너스 제휴 링크입니다. 구매 시 일정액의 수수료를 받을 수 있으며, 지원 여부와는 무관합니다.</p>' +
+        '<p class="affiliate-note partners-disclosure">아래 링크는 쿠팡 파트너스 제휴 링크입니다. 구매 시 일정액의 수수료를 받을 수 있으며, 지원 여부와는 무관합니다.</p>' +
         '<div class="affiliate-list">' + rows + '</div>' +
-        '<p class="affiliate-disclosure" data-disclosure>' + esc(CFG.COUPANG_DISCLOSURE_TEXT || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.') + '</p>' +
+        '<p class="affiliate-disclosure partners-disclosure" data-disclosure>' + esc(CFG.COUPANG_DISCLOSURE_TEXT || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.') + '</p>' +
       '</div>';
   }
 
@@ -607,7 +605,7 @@
           '</div>' +
         '</div>' +
         affiliateBoxHTML() +
-        '<div class="modal-section ad-slot" data-ad-slot="DETAIL" aria-label="광고"></div>' +
+        (adConfigured('DETAIL') ? '<div class="modal-section ad-slot" data-ad-slot="DETAIL" aria-label="광고"></div>' : '') +
         '<p class="modal-meta">기준 시각: ' + esc(fmtDateTime(state.data.meta.updatedAt)) + ' 스냅샷 · ' + esc(state.data.meta.dataNotice || '') + '</p>' +
       '</div>' +
       '<div class="modal-foot">' +

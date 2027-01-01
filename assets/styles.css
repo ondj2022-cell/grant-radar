@@ -758,3 +758,7 @@ html{scroll-padding-top:calc(var(--header-h) + var(--tabs-h) + 12px)}
 .sister-tabs-inner{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .sister-tabs-inner::-webkit-scrollbar{display:none}
 .sister-tab{flex:1 0 auto;padding:0 10px}
+
+/* 광고 미설정 시 빈 박스 숨김 · 파트너스 고지 가독성 */
+.ad-slot[hidden]{display:none!important}
+.partners-disclosure,.affiliate-disclosure,.affiliate-note{font-size:15px;color:var(--text);font-weight:600;line-height:1.65}
