@@ -1,12 +1,12 @@
 {
   "meta": {
     "site": "지원레이더",
-    "title": "지원금·국비지원 마감 스냅샷 (2027-01-01 저녁 KST)",
-    "updatedAt": "2027-01-01T19:02:45+09:00",
-    "dateLabel": "2027년 1월 1일 금요일",
+    "title": "지원금·국비지원 마감 스냅샷 (2027-01-02 저녁 KST)",
+    "updatedAt": "2027-01-02T19:01:14+09:00",
+    "dateLabel": "2027년 1월 2일 토요일",
     "dataType": "snapshot",
-    "dataNotice": "이 데이터는 2027-01-01 저녁(KST) 기준 각 기관의 공식 공고·보도자료를 확인해 정리한 참고용 스냅샷입니다. 공고 전 항목은 '공고 예정'으로 표시했습니다. 마감일·지원 금액·자격 요건은 기관 사정에 따라 변경되거나 조기 마감될 수 있으므로, 신청 전 반드시 공식 공고 원문에서 최종 확인하세요.",
-    "totalGrants": 62,
+    "dataNotice": "이 데이터는 2027-01-02 저녁(KST) 기준 각 기관의 공식 공고·보도자료를 확인해 정리한 참고용 스냅샷입니다. 공고 전 항목은 '공고 예정'으로 표시했습니다. 마감일·지원 금액·자격 요건은 기관 사정에 따라 변경되거나 조기 마감될 수 있으므로, 신청 전 반드시 공식 공고 원문에서 최종 확인하세요.",
+    "totalGrants": 66,
     "sources": [
       {
         "name": "기업마당 (중소벤처기업부)",
@@ -165,6 +165,198 @@
     }
   ],
   "grants": [
+    {
+      "id": "ai-youth-startup-voucher-supplier-2027",
+      "name": "2027년 AI 청년창업기업 동반성장 바우처 공급기업 모집",
+      "org": "과학기술정보통신부·정보통신산업진흥원(NIPA)",
+      "target": [
+        "youth"
+      ],
+      "field": "startup",
+      "region": "nation",
+      "regionDetail": "전국",
+      "emoji": "🤖",
+      "kind": "grant",
+      "benefit": "AX 솔루션 공급기업 등록 (제조기업 등 수요처 연계)",
+      "benefitAmount": null,
+      "benefitNote": "공급기업 등록 후 바우처 수요와 연계",
+      "deadline": "2027-01-12T17:00:00+09:00",
+      "startDate": "2026-12-30",
+      "upcoming": false,
+      "deadlineNote": null,
+      "statusOverride": null,
+      "eligibilityShort": "대표 만 39세 이하 청년기업 또는 창업기업 중 자체 개발 AI 솔루션 보유 국내법인",
+      "summary": "제조기업 등의 AX 도입·활용을 지원할 AI 솔루션을 보유한 청년·창업기업을 공급기업으로 모집합니다. 1월 12일 17시 마감입니다.",
+      "support": "선정된 공급기업은 사업 관리시스템에 등록돼 제조기업 등 수요처의 AX 도입·활용 지원과 연계됩니다. 서류 평가와 AI 솔루션 전문가 심사를 거칩니다.",
+      "targetDesc": "청년기업(대표자 만 39세 이하) 또는 창업기업 확인서 발급 가능 기업 중 자체 개발 AI 솔루션을 보유한 국내법인.",
+      "requirements": [
+        "대표자 만 39세 이하 청년기업 또는 창업기업 확인서 발급 가능 기업",
+        "자체 개발 AI 솔루션 보유 국내법인",
+        "정부 과제 참여제한·완전자본잠식 여부 등 심사"
+      ],
+      "documents": [
+        "공급기업 모집 안내서 기준 서류 (공고 첨부 확인)"
+      ],
+      "procedure": [
+        "사업 관리시스템(pms.youth-voucher.or.kr)에서 공급기업 등록 신청",
+        "서류 평가 및 AI 솔루션 전문가 심사",
+        "등록"
+      ],
+      "cautions": [
+        "2027년 1월 12일 17:00 마감, 이후 제출 불가",
+        "문의 043-931-5750/51 (평일 09~18시)"
+      ],
+      "applyMethod": "사업 관리시스템 온라인 신청",
+      "applySite": "정보통신산업진흥원",
+      "url": "https://nipa.kr/home/bsnsAll/1/nttDetail?tab=2&bbsNo=4&bsnsDtlsIemNo=&nttNo=17071",
+      "score": 78,
+      "tags": [],
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "anyang-startup-innovation-space-2027",
+      "name": "2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집",
+      "org": "경기도경제과학진흥원",
+      "target": [
+        "youth"
+      ],
+      "field": "startup",
+      "region": "incheon-gyeonggi",
+      "regionDetail": "경기 안양",
+      "emoji": "🏢",
+      "kind": "grant",
+      "benefit": "입주 좌석·호실 + 기술·경영 지원 (틔움 무상)",
+      "benefitAmount": null,
+      "benefitNote": "틔움 1인석·2~3인석 무상, 키움 4인실 유상",
+      "deadline": "2027-01-03T23:50:00+09:00",
+      "startDate": "2026-12-01",
+      "upcoming": false,
+      "deadlineNote": null,
+      "statusOverride": null,
+      "eligibilityShort": "예비창업자~창업 3년 이내 기술기반 창업기업",
+      "summary": "안양 창업혁신공간에 입주할 예비·초기 창업기업을 모집합니다. 1월 3일 23시 50분 마감이라 바로 확인하세요.",
+      "support": "틔움(Pre-BI, 예비~창업 1년 이내)은 최대 12개월, 키움(BI, 창업 1~3년 이내)은 최대 24개월 입주할 수 있습니다. 업무 공간과 기술·경영 지원을 제공합니다.",
+      "targetDesc": "예비창업자부터 창업 3년 이내 기술기반 창업기업. 구분별 입주 조건은 공고 원문 확인.",
+      "requirements": [
+        "틔움: 예비~창업 1년 이내 기업",
+        "키움: 창업 1년 이상~3년 이내 기업 (매출·투자·고용 조건 중 1개 이상)",
+        "모집 구분별 중복지원 불가"
+      ],
+      "documents": [
+        "입주신청서·사업계획서 등 공고 서식"
+      ],
+      "procedure": [
+        "경기스타트업플랫폼 온라인 접수 (~1/3 23:50)",
+        "서면·발표 평가",
+        "2027년 2월 입주 예정"
+      ],
+      "cautions": [
+        "2027년 1월 3일 23:50 마감",
+        "위치: 경기도 안양시 안양로 111",
+        "문의 031-830-8661"
+      ],
+      "applyMethod": "경기스타트업플랫폼 온라인 접수",
+      "applySite": "기업마당 공고",
+      "url": "https://bizinfo.go.kr/biz/bizb/selectBIZB200Detail.do?condition=&cpage=5&keyword=&mvnEntrprsRcritPblancId=MVNP_000000000000850&rows=10",
+      "score": 80,
+      "tags": [],
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "taean-youth-fishing-settlement-2027",
+      "name": "[충남] 태안군 2027년 청년어촌정착 지원사업 모집",
+      "org": "충청남도 태안군",
+      "target": [
+        "youth"
+      ],
+      "field": "startup",
+      "region": "local",
+      "regionDetail": "충남 태안",
+      "emoji": "🐟",
+      "kind": "grant",
+      "benefit": "청년어촌정착지원금 (경력 연차별 차등)",
+      "benefitAmount": null,
+      "benefitNote": "금액·지급 조건은 공고문 확인",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "startDate": "2026-12-15",
+      "upcoming": false,
+      "deadlineNote": "마감 시각은 공고 원문 확인",
+      "statusOverride": null,
+      "eligibilityShort": "태안 거주 만 18세 이상~40세 미만, 수산업 경력 3년 이하 경영인(예정자 포함)",
+      "summary": "태안군에서 어업·양식업·유통·가공업에 정착할 청년 경영인을 모집합니다. 1월 4일까지 태안군청 방문 접수입니다.",
+      "support": "우수 청년인력의 어업 창업과 어촌 정착을 돕는 영어정착자금을 지원합니다. 세부 금액과 지급 조건은 공고문에서 확인하세요.",
+      "targetDesc": "1987.1.1.~2009.12.31. 출생, 태안군 실제 거주(주민등록 포함), 수산업 경력 3년 이하 어업·양식업·유통업·가공업 경영인 또는 예정자.",
+      "requirements": [
+        "만 18세 이상~만 40세 미만",
+        "태안군 실제 거주 및 주민등록",
+        "수산업 경력 3년 이하 (예정자 포함)"
+      ],
+      "documents": [
+        "신청서·사업계획서 등 공고문 첨부 서식"
+      ],
+      "procedure": [
+        "공고문·양식 확인",
+        "태안군청 수산과 수산기술팀 방문 접수 (~1/4)",
+        "자격·사업계획 평가"
+      ],
+      "cautions": [
+        "방문 접수만 가능",
+        "문의 태안군청 수산과 수산기술팀 041-670-2803"
+      ],
+      "applyMethod": "방문 접수 (태안군청 수산과)",
+      "applySite": "기업마당 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128406",
+      "score": 76,
+      "tags": [],
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "earned-income-tax-credit-2027-expansion",
+      "name": "2027년 근로장려금 확대 (9월 신청분부터, 공고 예정)",
+      "org": "국세청·재정경제부",
+      "target": [
+        "jobseeker",
+        "allpeople"
+      ],
+      "field": "voucher",
+      "region": "nation",
+      "regionDetail": "전국",
+      "emoji": "💰",
+      "kind": "grant",
+      "benefit": "최대 360만 원 (맞벌이 가구)",
+      "benefitAmount": null,
+      "benefitNote": "단독 180만·홑벌이 310만·맞벌이 360만 원",
+      "deadline": null,
+      "startDate": null,
+      "upcoming": true,
+      "deadlineNote": "2027년 9월 신청분부터 적용 예정",
+      "statusOverride": null,
+      "eligibilityShort": "소득요건 완화: 단독 2,600만·홑벌이 3,700만·맞벌이 5,200만 원 미만",
+      "summary": "근로장려금 소득요건이 완화되고 최대 지급액이 오릅니다. 2027년 9월 신청분부터 적용 예정이라 신청 시기를 챙겨두세요.",
+      "support": "단독가구 소득요건 2,200만→2,600만 원, 홑벌이 3,200만→3,700만 원, 맞벌이 4,400만→5,200만 원으로 완화되고 최대 지급액은 각각 180만·310만·360만 원으로 인상됩니다.",
+      "targetDesc": "근로·사업소득이 있는 저소득 가구. 가구 유형별 소득요건과 재산 요건은 신청 공고에서 최종 확인하세요.",
+      "requirements": [
+        "가구 유형별 총소득 기준 미만",
+        "재산 요건 등 세부 기준은 신청 안내 확인"
+      ],
+      "documents": [
+        "신청 안내문 수령 시 간편 신청, 미수령 시 증빙서류 첨부"
+      ],
+      "procedure": [
+        "2027년 9월 신청분 안내 확인",
+        "홈택스·ARS·상담센터로 신청"
+      ],
+      "cautions": [
+        "공고 예정 항목입니다. 적용 시기와 기준은 최종 공고 확인",
+        "문의 장려금 상담센터 1566-3636"
+      ],
+      "applyMethod": "홈택스·ARS 신청 (신청 시기 도래 후)",
+      "applySite": "대한민국 정책브리핑",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148971808&pWise=mSub&pWiseSub=I1#visualNews",
+      "score": 82,
+      "tags": [],
+      "addedAt": "2027-01-02"
+    },
     {
       "id": "energy-voucher-2027",
       "name": "2027년 에너지바우처 (공고 예정)",
